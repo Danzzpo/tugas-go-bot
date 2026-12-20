@@ -1,0 +1,16 @@
+{
+  "name": "tugas-go-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bot WhatsApp Tugas GO Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.5.0",
+    "node-cron": "^4.6.0",
+    "pino": "^8.16.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "bulan": "2-2026",
+    "tanggal": "7/2/2026",
+    "waktu": "18:22",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "makalah",
+    "nominal": 40000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "20/2/2026",
+    "waktu": "03:53",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "makalah",
+    "nominal": 15000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "23/2/2026",
+    "waktu": "19:53",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "makalah",
+    "nominal": 15000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "23/2/2026",
+    "waktu": "20:54",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "artikel",
+    "nominal": 75000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "25/2/2026",
+    "waktu": "16:08",
+    "penjoki": "Asif",
+    "jenis": "referensi",
+    "nominal": 25000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "26/2/2026",
+    "waktu": "21:28",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "mindmaping",
+    "nominal": 17500
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "28/2/2026",
+    "waktu": "11:12",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "artikel",
+    "nominal": 45000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "28/2/2026",
+    "waktu": "12:38",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "artikel",
+    "nominal": 50000
+  },
+  {
+    "bulan": "2-2026",
+    "tanggal": "28/2/2026",
+    "waktu": "17:05",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "makalah",
+    "nominal": 35000
+  },
+  {
+    "bulan": "3-2026",
+    "tanggal": "4/3/2026",
+    "waktu": "23:49",
+    "penjoki": "Aziz",
+    "jenis": "jurnal",
+    "nominal": 3000
+  },
+  {
+    "bulan": "3-2026",
+    "tanggal": "11/3/2026",
+    "waktu": "21:32",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "turnitin",
+    "nominal": 10000
+  },
+  {
+    "bulan": "4-2026",
+    "tanggal": "1/4/2026",
+    "waktu": "08:00",
+    "penjoki": "Ramdan (Owner)",
+    "jenis": "turnitin",
+    "nominal": 20000
+  }
+]
